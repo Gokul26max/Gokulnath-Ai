@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Gokulnath V, aspiring software developer skilled in Python, Java, MySQL and web development." />
+  <meta name="theme-color" content="#080b16" />
+  <title>Gokulnath V | Software Developer</title>
+  <style>
+    :root{--bg:#080b16;--panel:#101629;--panel2:#121a31;--text:#f4f7ff;--muted:#a8b1c7;--blue:#4da8ff;--purple:#9a6bff;--line:rgba(173,190,255,.14);--grad:linear-gradient(110deg,#4da8ff,#a16bff)}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(circle at 78% 12%,rgba(91,73,205,.18),transparent 28%),radial-gradient(circle at 8% 38%,rgba(38,130,221,.12),transparent 26%),var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}
+    .container{width:min(1120px,90%);margin:auto}
+    .nav-wrap{position:sticky;top:0;z-index:20;background:rgba(8,11,22,.78);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:850;letter-spacing:.08em;font-size:1.12rem}.brand span{color:var(--blue)}
+    .nav-links{display:flex;gap:27px;align-items:center;color:#c6cee0;font-size:.9rem}
+    .nav-links a:hover{color:#fff}.menu{display:none;background:none;border:1px solid var(--line);color:white;padding:8px 11px;border-radius:9px;font-size:1.2rem}
+    .hero{min-height:calc(100vh - 76px);display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:55px;padding:80px 0 95px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:#a9cfff;background:rgba(77,168,255,.09);border:1px solid rgba(77,168,255,.2);padding:7px 13px;border-radius:30px;font-size:.8rem;margin-bottom:23px}
+    .dot{width:7px;height:7px;border-radius:50%;background:#61e6b4;box-shadow:0 0 12px #61e6b4}
+    h1{font-size:clamp(3rem,7vw,5.5rem);line-height:1.04;letter-spacing:-.055em;margin-bottom:18px}
+    .gradient-text{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .role{font-size:clamp(1.1rem,2.1vw,1.55rem);color:#d7def0;font-weight:650;margin-bottom:17px}
+    .typed{color:#86c5ff}.cursor{display:inline-block;width:2px;height:1.1em;background:#86c5ff;vertical-align:-.15em;margin-left:3px;animation:blink .8s infinite}
+    @keyframes blink{50%{opacity:0}}
+    .hero-copy{max-width:630px;color:var(--muted);font-size:1.04rem}
+    .actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 19px;border-radius:11px;font-weight:700;font-size:.92rem;transition:.25s;border:1px solid var(--line)}
+    .btn-primary{background:var(--grad);color:white;border:0;box-shadow:0 10px 35px rgba(91,112,255,.2)}
+    .btn-secondary{background:rgba(255,255,255,.035);color:#e8edfa}
+    .btn:hover{transform:translateY(-3px);filter:brightness(1.1)}
+    .socials{display:flex;gap:12px;margin-top:25px}.socials a{width:40px;height:40px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;color:#cbd7ef;font-size:.8rem;font-weight:800;background:rgba(255,255,255,.025)}.socials a:hover{border-color:#6eaaff;color:white}
+    .portrait-area{display:grid;place-items:center;position:relative}
+    .portrait-glow{position:absolute;width:320px;height:320px;border-radius:50%;background:linear-gradient(135deg,rgba(77,168,255,.25),rgba(161,107,255,.25));filter:blur(50px)}
+    .portrait{width:min(330px,75vw);aspect-ratio:1;border-radius:35% 35% 42% 42%;border:1px solid rgba(173,190,255,.3);background:linear-gradient(145deg,#172b50,#17132e 65%,#0d1428);display:grid;place-items:center;position:relative;box-shadow:0 30px 90px rgba(0,0,0,.4),inset 0 0 45px rgba(120,130,255,.12);overflow:hidden}
+    .portrait:before,.portrait:after{content:"";position:absolute;border:1px solid rgba(126,170,255,.18);border-radius:50%;width:280px;height:280px}
+    .portrait:after{width:220px;height:220px}
+    .initials{font-size:5.2rem;font-weight:900;letter-spacing:-.09em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;z-index:1}
+    .float-card{position:absolute;right:-4px;bottom:30px;padding:12px 16px;border:1px solid var(--line);border-radius:13px;background:rgba(16,22,41,.85);backdrop-filter:blur(14px);font-size:.82rem;color:#dce6ff;box-shadow:0 15px 35px rgba(0,0,0,.25)}
+    section{padding:92px 0;scroll-margin-top:75px}
+    .section-head{margin-bottom:38px}.kicker{color:#8dbfff;text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:800}.section-title{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.04em;margin-top:7px}.section-sub{color:var(--muted);max-width:650px;margin-top:10px}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:25px}
+    .glass{background:linear-gradient(145deg,rgba(20,29,53,.88),rgba(13,19,36,.85));border:1px solid var(--line);border-radius:19px;padding:27px;box-shadow:0 18px 50px rgba(0,0,0,.12)}
+    .about-text{color:#b8c2d8}.about-text p+p{margin-top:15px}
+    .quick-facts{display:grid;grid-template-columns:1fr 1fr;gap:13px}.fact{padding:18px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid var(--line)}.fact strong{display:block;font-size:1.2rem;color:#fff}.fact span{color:var(--muted);font-size:.82rem}
+    .skills-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.skill-card{padding:20px;border-radius:15px;background:rgba(18,26,49,.75);border:1px solid var(--line);transition:.25s}.skill-card:hover{transform:translateY(-5px);border-color:rgba(100,167,255,.55)}.skill-icon{font-size:1.35rem;margin-bottom:12px}.skill-card h3{font-size:1rem;margin-bottom:5px}.skill-card p{font-size:.82rem;color:var(--muted)}
+    .projects{display:grid;grid-template-columns:1fr 1fr;gap:20px}.project{position:relative;overflow:hidden}.project:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:rgba(85,119,255,.12);filter:blur(35px);right:-70px;top:-80px}.project>*{position:relative}.project-no{font-size:.75rem;color:#89baff;letter-spacing:.12em;font-weight:800}.project h3{font-size:1.25rem;line-height:1.35;margin:10px 0}.project p{color:var(--muted);font-size:.9rem}.tags{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0}.tag{font-size:.72rem;color:#c9d9ff;padding:5px 9px;border:1px solid rgba(117,157,255,.2);background:rgba(88,122,255,.08);border-radius:20px}.feature-list{padding-left:18px;color:#b8c2d8;font-size:.85rem;margin:12px 0 18px}.project-link{color:#8fc4ff;font-size:.85rem;font-weight:700}
+    .timeline{border-left:1px solid rgba(111,162,255,.35);margin-left:9px;padding-left:25px}.timeline-item{position:relative;padding:4px 0 25px}.timeline-item:before{content:"";position:absolute;left:-31px;top:10px;width:11px;height:11px;border-radius:50%;background:#70b5ff;box-shadow:0 0 15px #70b5ff}.timeline-item h3{font-size:1.15rem}.timeline-item p{color:var(--muted)}.date{font-size:.78rem;color:#8fc4ff;font-weight:700}
+    .cert-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.cert{display:flex;gap:14px;align-items:center}.cert-icon{width:43px;height:43px;display:grid;place-items:center;border-radius:12px;background:rgba(101,130,255,.13);color:#9ac8ff;font-size:1.2rem;flex-shrink:0}.cert h3{font-size:.94rem}.cert p{font-size:.8rem;color:var(--muted)}
+    .interest-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.interest{padding:17px;text-align:center;border-radius:13px;border:1px solid var(--line);background:rgba(255,255,255,.025);font-size:.88rem;color:#d3dcf1}
+    .contact-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:22px}.contact-info p{color:var(--muted);margin:9px 0 20px}.contact-item{padding:12px 0;border-bottom:1px solid var(--line);font-size:.9rem;color:#dce5f8}.contact-item span{display:block;color:#8290ad;font-size:.72rem}.form{display:grid;gap:13px}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}input,textarea{width:100%;padding:13px 14px;background:rgba(4,8,18,.6);border:1px solid var(--line);border-radius:10px;color:white;font:inherit;outline:none}input:focus,textarea:focus{border-color:#6baeff}textarea{min-height:130px;resize:vertical}.form-note{font-size:.76rem;color:#8f9bb4}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:#8e9ab2;font-size:.82rem}.footer-inner{display:flex;justify-content:space-between;gap:15px;align-items:center}
+    .top{position:fixed;right:20px;bottom:20px;width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:#17213a;color:white;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.2s}.top.show{opacity:1;pointer-events:auto}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;text-align:center;gap:45px;padding-top:65px}.hero-copy{margin:auto}.actions,.socials{justify-content:center}.portrait-area{grid-row:1}.portrait{width:245px}.float-card{right:calc(50% - 150px)}.about-grid,.contact-grid{grid-template-columns:1fr}.skills-grid,.interest-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:620px){nav{height:66px}.menu{display:block}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;background:#0d1325;padding:20px 5%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.hero{min-height:auto;padding:65px 0 75px}.portrait{width:210px}.initials{font-size:4rem}.float-card{bottom:10px;font-size:.72rem}.projects,.cert-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}section{padding:70px 0}.form-row{grid-template-columns:1fr}.footer-inner{flex-direction:column;text-align:center}.quick-facts{gap:9px}.fact{padding:13px}}
+  </style>
+</head>
+<body>
+  <div class="nav-wrap"><nav class="container">
+    <a class="brand" href="#home">GOKULNATH<span>.</span></a>
+    <button class="menu" id="menu" aria-label="Toggle navigation">☰</button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </div>
+  </nav></div>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-content reveal">
+        <div class="eyebrow"><i class="dot"></i> OPEN TO ENTRY-LEVEL OPPORTUNITIES</div>
+        <h1>Hi, I'm <span class="gradient-text">Gokulnath V</span></h1>
+        <div class="role">I'm an aspiring <span class="typed" id="typed">Software Developer</span><span class="cursor"></span></div>
+        <p class="hero-copy">Passionate about building innovative web applications, solving problems and transforming ideas into digital experiences.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="Gokulnath_V_Resume.pdf" download>↓ Download My Resume</a>
+          <a class="btn btn-secondary" href="#projects">Explore My Projects ↗</a>
+        </div>
+        <div class="socials">
+          <!-- Replace # with your actual profile URLs -->
+          <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub">GH</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn">in</a>
+          <a href="mailto:vgokulnath2604@gmail.com" aria-label="Email">✉</a>
+        </div>
+      </div>
+      <div class="portrait-area reveal">
+        <div class="portrait-glow"></div>
+        <div class="portrait" aria-label="Gokulnath V profile placeholder"><span class="initials">GV</span></div>
+        <div class="float-card">✦ Python · Java · MySQL</div>
+      </div>
+    </section>
+
+    <section id="about"><div class="container">
+      <div class="section-head reveal"><div class="kicker">GET TO KNOW ME</div><h2 class="section-title">About <span class="gradient-text">Me</span></h2></div>
+      <div class="about-grid">
+        <div class="glass about-text reveal">
+          <p>I am Gokulnath V, a B.Sc. Information Technology graduate and aspiring Software Developer.</p>
+          <p>I have foundational knowledge of Python, Java, HTML, CSS and MySQL. I enjoy developing responsive websites, integrating frontend interfaces with backend services and exploring AI-assisted development tools.</p>
+          <p>I am passionate about learning new technologies and building practical solutions. I am looking for an opportunity to contribute, collaborate and grow as a developer.</p>
+        </div>
+        <div class="glass quick-facts reveal">
+          <div class="fact"><strong>B.Sc. IT</strong><span>Graduate</span></div>
+          <div class="fact"><strong>2</strong><span>Academic projects</span></div>
+          <div class="fact"><strong>5+</strong><span>Core technologies</span></div>
+          <div class="fact"><strong>Fresher</strong><span>Career level</span></div>
+        </div>
+      </div>
+    </div></section>
+
+    <section id="skills"><div class="container">
+      <div class="section-head reveal"><div class="kicker">WHAT I WORK WITH</div><h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2><p class="section-sub">A growing toolkit across programming, web development, databases and design.</p></div>
+      <div class="skills-grid">
+        <div class="skill-card reveal"><div class="skill-icon">⌘</div><h3>Python</h3><p>Programming fundamentals</p></div>
+        <div class="skill-card reveal"><div class="skill-icon">☕</div><h3>Java</h3><p>Basic programming concepts</p></div>
+        <div class="skill-card reveal"><div class="skill-icon">〈/〉</div><h3>HTML5 & CSS3</h3><p>Responsive web interfaces</p></div>
+        <div class="skill-card reveal"><div class="skill-icon">▤</div><h3>MySQL</h3><p>SQL and relational databases</p></div>
+        <div class="skill-card reveal"><div class="skill-icon">↔</div><h3>API Integration</h3><p>Frontend and backend connection</p></div>
+        <div class="skill-card reveal"><div class="skill-icon">◈</div><h3>Figma</h3><p>UI/UX prototyping</p></div>
+        <div class="skill-card reveal"><div class="skill-icon">✧</div><h3>Stitch AI</h3><p>AI-assisted UI generation</p></div>
+        <div class="skill-card reveal"><div class="skill-icon">✦</div><h3>Prompt Engineering</h3><p>AI-assisted workflows</p></div>
+      </div>
+    </div></section>
+
+    <section id="projects"><div class="container">
+      <div class="section-head reveal"><div class="kicker">SELECTED WORK</div><h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2><p class="section-sub">Academic and development projects that reflect my interest in practical software solutions.</p></div>
+      <div class="projects">
+        <article class="glass project reveal">
+          <div class="project-no">PROJECT 01</div><h3>Smart Agriculture Monitoring & Crop Recommendation Web Portal</h3>
+          <p>Developed an AI-driven web portal that analyzes soil nutrient metrics and real-time weather data to generate crop recommendations. Built responsive interfaces and integrated backend models with external weather APIs.</p>
+          <ul class="feature-list"><li>Soil health analysis and crop recommendations</li><li>Weather API integration</li><li>Visualization dashboard and responsive interface</li></ul>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Python</span><span class="tag">Backend</span><span class="tag">API</span></div>
+          <a class="project-link" href="mailto:vgokulnath2604@gmail.com?subject=Smart%20Agriculture%20Project">Ask me about this project ↗</a>
+        </article>
+        <article class="glass project reveal">
+          <div class="project-no">PROJECT 02</div><h3>Responsive Web Pages & Backend Integration Modules</h3>
+          <p>Designed UI wireframes and rapid prototypes using Figma and Stitch AI, then translated layouts into structured HTML and CSS pages. Connected frontend components with backend logic and MySQL databases.</p>
+          <ul class="feature-list"><li>Responsive layouts and interactive forms</li><li>Backend and MySQL integration</li><li>Structured data storage and retrieval</li></ul>
+          <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Java</span><span class="tag">Python</span><span class="tag">MySQL</span><span class="tag">Figma</span></div>
+          <a class="project-link" href="mailto:vgokulnath2604@gmail.com?subject=Web%20Integration%20Project">Ask me about this project ↗</a>
+        </article>
+      </div>
+    </div></section>
+
+    <section id="education"><div class="container">
+      <div class="section-head reveal"><div class="kicker">MY BACKGROUND</div><h2 class="section-title">Education & <span class="gradient-text">Certifications</span></h2></div>
+      <div class="about-grid">
+        <div class="glass reveal"><h3 style="margin-bottom:22px">Education</h3><div class="timeline"><div class="timeline-item"><div class="date">2020 – 2023</div><h3>B.Sc. Information Technology</h3><p>Kongu Arts and Science College</p></div></div></div>
+        <div class="glass reveal"><h3 style="margin-bottom:18px">Certifications & Training</h3><div class="cert-grid">
+          <div class="cert"><div class="cert-icon">✦</div><div><h3>Generative AI</h3><p>Techpanda</p></div></div>
+          <div class="cert"><div class="cert-icon">⌘</div><div><h3>Java Skill Test</h3><p>HackerRank</p></div></div>
+          <div class="cert"><div class="cert-icon">C</div><div><h3>Art of C Programming</h3><p>Kongu Arts and Science College</p></div></div>
+          <div class="cert"><div class="cert-icon">✧</div><div><h3>Soft Skills Training</h3><p>Kongu Engineering College</p></div></div>
+        </div></div>
+      </div>
+    </div></section>
+
+    <section id="interests"><div class="container">
+      <div class="section-head reveal"><div class="kicker">WHAT EXCITES ME</div><h2 class="section-title">Areas of <span class="gradient-text">Interest</span></h2></div>
+      <div class="interest-grid"><div class="interest reveal">Full Stack Web Development</div><div class="interest reveal">Backend Engineering</div><div class="interest reveal">Database Engineering</div><div class="interest reveal">AI-Assisted UI/UX & Prompting</div></div>
+    </div></section>
+
+    <section id="contact"><div class="container">
+      <div class="section-head reveal"><div class="kicker">LET'S CONNECT</div><h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2><p class="section-sub">Have an opportunity or want to discuss a project? Send me a message.</p></div>
+      <div class="contact-grid">
+        <div class="glass contact-info reveal"><h3>Contact Details</h3><p>I’m open to entry-level software developer opportunities and professional connections.</p>
+          <div class="contact-item"><span>EMAIL</span><a href="mailto:vgokulnath2604@gmail.com">vgokulnath2604@gmail.com</a></div>
+          <div class="contact-item"><span>PHONE</span><a href="tel:+919788434302">+91 9788434302</a></div>
+          <div class="contact-item"><span>LOCATION</span>India · Open to relocation</div>
+        </div>
+        <form class="glass form reveal" id="contactForm">
+          <div class="form-row"><input name="name" placeholder="Your name" required /><input name="email" type="email" placeholder="Your email" required /></div>
+          <input name="subject" placeholder="Subject" required />
+          <textarea name="message" placeholder="Your message..." required></textarea>
+          <button class="btn btn-primary" type="submit">Send Message ↗</button>
+          <p class="form-note">This form opens your email app with your message ready to send.</p>
+        </form>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="container footer-inner"><span>© <span id="year"></span> GOKULNATH V. All rights reserved.</span><span>Designed & Developed with ❤️ by GOKULNATH V</span></div></footer>
+  <a class="top" id="top" href="#home" aria-label="Back to top">↑</a>
+  <script>
+    const menu=document.getElementById('menu'), navLinks=document.getElementById('navLinks');
+    menu.addEventListener('click',()=>navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+    const words=['Software Developer','Python Developer','Web Developer','MySQL Enthusiast'];
+    let wi=0,ci=0,del=false;const typed=document.getElementById('typed');
+    function type(){const w=words[wi];typed.textContent=w.slice(0,ci);if(!del&&ci<w.length)ci++;else if(del&&ci>0)ci--;else if(!del){del=true;setTimeout(type,1100);return}else{del=false;wi=(wi+1)%words.length}setTimeout(type,del?48:85)} type();
+    const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+    const topBtn=document.getElementById('top');window.addEventListener('scroll',()=>topBtn.classList.toggle('show',window.scrollY>500));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const f=new FormData(e.target);const subject=encodeURIComponent(f.get('subject'));const body=encodeURIComponent(`Name: ${f.get('name')}\nEmail: ${f.get('email')}\n\n${f.get('message')}`);window.location.href=`mailto:vgokulnath2604@gmail.com?subject=${subject}&body=${body}`});
+  </script>
+</body>
+</html>
